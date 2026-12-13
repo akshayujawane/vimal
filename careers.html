@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers | Vimal Industries</title>
+  <meta name="description" content="Become a part of Vimal industries and see what exciting and rewarding opportunities await" />
+  <link rel="icon" type="image/png" href="assets/images/VIMAL-FINAL-logo.png" sizes="32x32" />
+  <link rel="shortcut icon" type="image/png" href="assets/images/VIMAL-FINAL-logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Reusable Accessible Header Component (includes Skip to Main Content link) -->
+  <div id="header-component"></div>
+
+  
+  <div class="titlebar text-left">
+    <div class="titlebar-inner">
+      <div class="container1180">
+        <h1>Careers</h1>
+        <nav aria-label="Breadcrumb" class="breadcrumbs">
+          <a href="index.html">Home</a> &nbsp;/&nbsp; <span aria-current="page">Careers</span>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <main class="content" id="content" tabindex="-1">
+    <section style="margin-top: 80px; margin-bottom: 80px;" aria-labelledby="careerHeading">
+      <div class="container1180" style="max-width: 780px;">
+        <h2 id="careerHeading" style="font-size: 24px; font-weight: 600; color: rgb(0, 0, 0); margin-bottom: 10px;">Join Our Team</h2>
+        <p style="font-size: 16px; color: #000000; margin-bottom: 30px;">
+          Become a part of Vimal industries and see what exciting and rewarding opportunities await
+        </p>
+
+       <form action="send-mail.php" method="post" enctype="multipart/form-data" data-vimal-form="career" novalidate>
+          <input type="hidden" name="form_type" value="career" />
+
+          <div class="form-field">
+            <label for="careerName" class="form-label">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="careerName" class="lqd-form-control" type="text" name="Name" placeholder="Name" required aria-required="true" aria-describedby="careerNameError" autocomplete="name" />
+            <p id="careerNameError" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="careerEmail" class="form-label">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="careerEmail" class="lqd-form-control" type="email" name="Email" placeholder="Email" required aria-required="true" aria-describedby="careerEmailError" autocomplete="email" />
+            <p id="careerEmailError" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="careerPhone" class="form-label">Phone Number</label>
+            <input id="careerPhone" class="lqd-form-control" type="tel" name="PhoneNumber" placeholder="Phone Number" aria-describedby="careerPhoneError" autocomplete="tel" />
+            <p id="careerPhoneError" class="field-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="careerResume" class="form-label">Upload Resume <span class="req" aria-hidden="true">*</span></label>
+            <input id="careerResume" class="lqd-form-control" type="file" name="UploadResume" accept=".pdf,.doc,.docx,image/*" required aria-required="true" aria-describedby="careerResumeError" />
+            <p id="careerResumeError" class="field-error" role="alert"></p>
+          </div>
+
+          <button type="submit" class="lqd-submit-btn">Submit</button>
+          <div class="form-status-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Reusable Accessible Footer Component -->
+  <div id="footer-component"></div>
+
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>
